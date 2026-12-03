@@ -1,4 +1,4 @@
-const CACHE = 'exi-academy-pwa-v6-catalog';
+const CACHE = 'exi-academy-pwa-v7-gloves';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './vendor/jszip.min.js', './assets/icon-192.png', './assets/icon-512.png',
